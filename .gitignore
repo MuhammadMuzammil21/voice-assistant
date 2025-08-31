@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual environment
+venv/
+.env/
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Audio recordings
+*.wav
+*.mp3
+
+# API keys / sensitive
+.env.local
+.env.*.local
+secrets.json
+apikeys.txt
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/

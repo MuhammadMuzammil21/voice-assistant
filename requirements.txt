@@ -1,0 +1,16 @@
+# Core AI services
+openai>=1.0.0
+elevenlabs>=1.0.0
+
+# Speech-to-text
+whisper>=1.0
+numpy>=1.23.0
+
+# Wake word detection
+pvporcupine>=3.0.0
+
+# Audio input/output
+pyaudio>=0.2.13
+
+# Env management (optional, recommended)
+python-dotenv>=1.0.0
