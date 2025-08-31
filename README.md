@@ -82,15 +82,18 @@ python assistant.py
 
 ## 📂 Project Structure
 
+```
 voice-assistant/
-│── assistant.py      # Main assistant loop
-│── gpt.py            # GPT/OpenAI API integration
-│── record.py         # Audio recording and Whisper STT
-│── tts.py            # ElevenLabs TTS integration
-│── wake_word.py      # Wake word detection
-│── requirements.txt  # Dependencies
-│── README.md         # Documentation
+│── assistant.py        # Main assistant loop
+│── step1_record.py     # Test mic + Whisper
+│── step2_gpt.py        # Test GPT connection
+│── step3_tts.py        # Test ElevenLabs voice
+│── wake_word.py        # Test wake word detection
+│── requirements.txt    # Dependencies
+│── README.md           # Documentation
+│── .gitignore          # Ignore sensitive files
 
+```
 
 ## ⚠️ Notes
 
