@@ -24,7 +24,7 @@ Clone the repo and set up a virtual environment:
 
 ```powershell
 # Windows PowerShell
-git clone https://github.com/your-username/voice-assistant.git
+git clone https://github.com/MuhammadMuzammil21/voice-assistant.git
 cd voice-assistant
 python -m venv venv
 venv\Scripts\Activate.ps1
